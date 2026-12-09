@@ -1,0 +1,12 @@
+{
+  "folium": 2,
+  "id": "immersive-playback-page",
+  "name": "阿虞",
+  "version": "1.5.0",
+  "folia": ">=0.8.2",
+  "description": "沉浸播放页，支持逐词歌词、贴底与悬浮底栏、就地音量和首页听歌识曲。",
+  "preview": "preview.png",
+  "main": "main.cjs",
+  "client": "client.mjs",
+  "permissions": ["playback.control", "net.fetch", "filesystem.data"]
+}
