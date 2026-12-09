@@ -38,6 +38,11 @@ Windows 采集组件 `windows-loopback.exe` 随 ZIP 提供，源码为 `windows-
 
 ![位于播放器右侧的可搜索播放队列，显示已获取的歌曲封面](docs/queue.png)
 
+### 听歌识曲
+
+<img width="794" height="713" alt="image" src="https://github.com/user-attachments/assets/29525f44-bc79-4eb3-b858-5691f2c8e20d" />
+
+
 ## 安装和使用
 
 1. 在 Folia 的「设置 → 模组」开启「模组系统」与「社区模组」。
